@@ -1,0 +1,9 @@
+server:
+  address: 127.0.0.1
+  port: 8080
+claims:
+  bucket: ${CLAIMS_BUCKET}
+  queue-url: ${CLAIMS_QUEUE_URL}
+  table: ${CLAIMS_TABLE}
+  agent-url: ${CLAIMS_AGENT_URL:http://127.0.0.1:8000/evaluate}
+  worker-enabled: ${CLAIMS_WORKER_ENABLED:true}
